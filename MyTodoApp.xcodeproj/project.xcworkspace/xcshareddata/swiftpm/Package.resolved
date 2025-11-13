@@ -1,0 +1,15 @@
+{
+  "originHash" : "4590e0b1bc0bdff9f1b85dd5125ae764f4cd63511e4c901ea4635d17d074a7a6",
+  "pins" : [
+    {
+      "identity" : "starscream",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/daltoniam/Starscream.git",
+      "state" : {
+        "revision" : "c6bfd1af48efcc9a9ad203665db12375ba6b145a",
+        "version" : "4.0.8"
+      }
+    }
+  ],
+  "version" : 3
+}
